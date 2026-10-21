@@ -1,7 +1,0 @@
-__pycache__/
-*.pyc
-data/
-.env
-.env.*
-*.sqlite3
-*.sqlite3-*
