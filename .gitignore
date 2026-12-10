@@ -1,0 +1,28 @@
+# Build outputs
+**/bin/
+**/obj/
+**/artifacts/
+**/TestResults/
+.vs/
+.vscode/
+.idea/
+
+# Native build outputs
+**/build/
+**/out/
+CMakeFiles/
+CMakeCache.txt
+
+# Local/user files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.log
+*.dmp
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
